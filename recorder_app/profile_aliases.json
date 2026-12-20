@@ -1,0 +1,8 @@
+{
+  "profiles": [
+    {
+      "sec_uid": "EXAMPLE_PROFILE_01",
+      "unique_id": "example_channel_01"
+    }
+  ]
+}

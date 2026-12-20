@@ -1,0 +1,32 @@
+{
+  "short": {
+    "metadata": {
+      "width": 1280,
+      "height": 720,
+      "duration": 23.88,
+      "fps": 25.0
+    },
+    "decoded": {
+      "decoded_video_frames": 590,
+      "decoded_audio_seconds": 23.8,
+      "max_video_gap_seconds": 0.04,
+      "video_gaps_over_half_second": 0,
+      "nonincreasing_video_timestamps": 0
+    }
+  },
+  "long": {
+    "metadata": {
+      "width": 720,
+      "height": 1280,
+      "duration": 199.966,
+      "fps": 30.0
+    },
+    "decoded": {
+      "decoded_video_frames": 5995,
+      "decoded_audio_seconds": 199.915,
+      "max_video_gap_seconds": 0.033334,
+      "video_gaps_over_half_second": 0,
+      "nonincreasing_video_timestamps": 0
+    }
+  }
+}
